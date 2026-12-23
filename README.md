@@ -1,6 +1,6 @@
 ### Olaoluwa Abiodun
 
-I'm an AI automation engineer. I build AI assistants and internal tools for work that teams still do by hand.
+I'm an AI automation and full-stack engineer. I build AI assistants and internal tools for work that teams still do by hand.
 
 My portfolio has the full case studies: **[abiodunolaoluwa.github.io](https://abiodunolaoluwa.github.io)**
 
@@ -8,7 +8,7 @@ My portfolio has the full case studies: **[abiodunolaoluwa.github.io](https://ab
 
 Property managers in Nigeria often track rent across WhatsApp, paper and Excel, so it's hard to say who has paid or how much each landlord is owed. Rentyx kept the properties, tenants, payments and repairs in one place.
 
-I built the product and onboarded the firms that piloted it. It's offline now, but you can still [log in to a demo](https://abiodunolaoluwa.github.io/work/rentyx/). TypeScript, Next.js, PostgreSQL, Claude.
+I built the product, built and ran the [outbound system](https://abiodunolaoluwa.github.io/work/outbound/) that found and contacted firms, took the sales calls and onboarded the firms that piloted it. It's offline now, but you can still [log in to a demo](https://abiodunolaoluwa.github.io/work/rentyx/). TypeScript, Next.js, PostgreSQL, Claude.
 
 #### Code you can read
 
@@ -26,7 +26,7 @@ The rules on cold email and calls differ by country and are slow to search. Cite
 I spent two years helping early-stage US startups hire, and built tools for the team along the way. The code is private, but each one has a case study with a sample to try.
 
 - [Bluey](https://abiodunolaoluwa.github.io/work/bluey/) answered the team's questions from our own project files.
-- [Profile screening](https://abiodunolaoluwa.github.io/work/profile-screening/) cut thousands of LinkedIn profiles down to the ones worth reading.
+- [Lead screening](https://abiodunolaoluwa.github.io/work/lead-screening/) cut thousands of LinkedIn profiles down to the ones worth reading.
 - [The qualification game](https://abiodunolaoluwa.github.io/work/profile-game/) teaches people to judge a profile using past decisions.
 
 I'm open to full-time and contract work: [mate.olaoluwa@gmail.com](mailto:mate.olaoluwa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abiodunolaoluwa/)
