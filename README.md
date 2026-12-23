@@ -1,6 +1,6 @@
 ### Olaoluwa Abiodun
 
-I'm an AI automation and full-stack engineer. I build AI assistants and internal tools for work that teams still do by hand.
+I'm an AI automation and full-stack engineer. I build AI assistants and internal tools that take repetitive work off people's plates.
 
 My portfolio has the full case studies: **[abiodunolaoluwa.github.io](https://abiodunolaoluwa.github.io)**
 
