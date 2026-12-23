@@ -6,9 +6,9 @@ My portfolio has the full case studies: **[abiodunolaoluwa.github.io](https://ab
 
 #### Rentyx
 
-Property managers in Nigeria often track rent across WhatsApp, paper and Excel, so it's hard to say who has paid or how much each landlord is owed. Rentyx kept the properties, tenants, payments and repairs in one place.
+A lot of rent tracking and property management in Nigeria is still done across WhatsApp, paper, and Excel at best, so it's hard to say who has paid or how much each landlord is owed. Rentyx kept the properties, tenants, payments and repairs in one place.
 
-I built the product, built and ran the [outbound system](https://abiodunolaoluwa.github.io/work/outbound/) that found and contacted firms, took the sales calls and onboarded the firms that piloted it. It's offline now, but you can still [log in to a demo](https://abiodunolaoluwa.github.io/work/rentyx/). TypeScript, Next.js, PostgreSQL, Claude.
+I built the product from scratch, built and ran the [outbound system](https://abiodunolaoluwa.github.io/work/outbound/) that found and contacted firms, took the sales calls and onboarded the firms that piloted it. It's offline now, but you can still [log in to a demo](https://abiodunolaoluwa.github.io/work/rentyx/). TypeScript, Next.js, PostgreSQL, Claude.
 
 #### Code you can read
 
