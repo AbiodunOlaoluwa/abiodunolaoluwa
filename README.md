@@ -23,10 +23,10 @@ The rules on cold email and calls differ by country and are slow to search. Cite
 
 #### Tools I built at Sourcing Sprints
 
-I spent two years helping early-stage US startups hire, and built tools for the team along the way. The code is private, but each one has a case study with screenshots.
+I spent two years helping early-stage US startups hire, and built tools for the team along the way. The code is private, but each one has a case study that shows how it worked.
 
-- [Bluey](https://abiodunolaoluwa.github.io/work/bluey/) is a RAG assistant in Google Chat with the context of every project.
+- [Bluey](https://abiodunolaoluwa.github.io/work/bluey/) was a RAG assistant in Google Chat with the context of every project.
 - [AI lead screening](https://abiodunolaoluwa.github.io/work/lead-screening/) checks tens of thousands of LinkedIn profiles against a client's requirements.
-- [The qualification game](https://abiodunolaoluwa.github.io/work/profile-game/) trains new recruiters on real past decisions.
+- [The qualification game](https://abiodunolaoluwa.github.io/work/profile-game/) is a training tool built on nearly 30,000 saved profiles from past projects.
 
 I'm open to full-time and contract work: [mate.olaoluwa@gmail.com](mailto:mate.olaoluwa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abiodunolaoluwa/)
