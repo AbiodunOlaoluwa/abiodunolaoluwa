@@ -1,6 +1,6 @@
-### Olaoluwa Abiodun
+### Ola Abiodun
 
-I'm an AI automation and full-stack engineer. I build AI assistants and internal tools that take repetitive work off people's plates.
+I'm an AI automation and full-stack engineer. I build AI systems and internal tools for ops-heavy, founder-led teams.
 
 My portfolio has the full case studies: **[abiodunolaoluwa.github.io](https://abiodunolaoluwa.github.io)**
 
@@ -8,7 +8,7 @@ My portfolio has the full case studies: **[abiodunolaoluwa.github.io](https://ab
 
 A lot of rent tracking and property management in Nigeria is still done across WhatsApp, paper, and Excel at best, and most of the follow-up is done by hand. Rentyx brought the properties, tenants, rent, repairs and everyday tasks together, so firms could run their entire operations from a single platform.
 
-I built the product from scratch, built and ran the [outbound system](https://abiodunolaoluwa.github.io/work/outbound/) that found and contacted firms, took the sales calls and onboarded the firms that piloted it. It's offline now, but you can still [log in to a demo](https://abiodunolaoluwa.github.io/work/rentyx/). TypeScript, Next.js, PostgreSQL, Claude.
+I built the product from scratch, built and ran the [outbound system](https://abiodunolaoluwa.github.io/work/outbound/) that found and contacted firms, took the sales calls and onboarded pilot firms managing more than 200 properties. The [case study](https://abiodunolaoluwa.github.io/work/rentyx/) has a demo with a short guided tour. TypeScript, Next.js, PostgreSQL, Claude.
 
 #### Code you can read
 
@@ -23,10 +23,10 @@ The rules on cold email and calls differ by country and are slow to search. Cite
 
 #### Tools I built at Sourcing Sprints
 
-I spent two years helping early-stage US startups hire, and built tools for the team along the way. The code is private, but each one has a case study with a sample to try.
+I spent two years helping early-stage US startups hire, and built tools for the team along the way. The code is private, but each one has a case study with screenshots.
 
-- [Bluey](https://abiodunolaoluwa.github.io/work/bluey/) answered the team's questions from our own project files.
-- [Lead screening](https://abiodunolaoluwa.github.io/work/lead-screening/) cut thousands of LinkedIn profiles down to the ones worth reading.
-- [The qualification game](https://abiodunolaoluwa.github.io/work/profile-game/) teaches people to judge a profile using past decisions.
+- [Bluey](https://abiodunolaoluwa.github.io/work/bluey/) is a RAG assistant in Google Chat with the context of every project.
+- [AI lead screening](https://abiodunolaoluwa.github.io/work/lead-screening/) checks tens of thousands of LinkedIn profiles against a client's requirements.
+- [The qualification game](https://abiodunolaoluwa.github.io/work/profile-game/) trains new recruiters on real past decisions.
 
 I'm open to full-time and contract work: [mate.olaoluwa@gmail.com](mailto:mate.olaoluwa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abiodunolaoluwa/)
